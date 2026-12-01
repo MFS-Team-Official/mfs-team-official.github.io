@@ -28,5 +28,95 @@
     "description": "Наш друг и UI-художник, который иногда нам помогает с логотипами.",
     "descriptionEn": "Our friend and UI artist who occasionally helps us with logo design.",
     "link": "https://vk.ru/corryzeronofficial"
+  },
+  {
+    "name": "Last Fallout Overhaul",
+    "nameEn": "Last Fallout Overhaul",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/cs_lfo_logo.png",
+    "description": "Модификация для Чистого Неба на базе Advanced X-Ray.",
+    "descriptionEn": "Clear Sky modification on Advanced X-Ray engine.",
+    "link": "https://www.moddb.com/mods/stalker-cs-last-fallout-overhaul-combo-mod/downloads/stalker-cs-lfo-2023-all-in-one-101123"
+  },
+  {
+    "name": "Dead Sky",
+    "nameEn": "Dead Sky",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/dead_sky_logo.png",
+    "description": "Модификация для Чистого Неба на базе Advanced X-Ray.",
+    "descriptionEn": "Clear Sky modification on Advanced X-Ray engine.",
+    "link": "https://discord.gg/D3tepEP3DP"
+  },
+  {
+    "name": "OGSR",
+    "nameEn": "OGSR",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/ogsr_logo.png",
+    "description": "Наши партнёры.",
+    "descriptionEn": "Our partners.",
+    "link": "https://discord.gg/Q6QDxbNcfR"
+  },
+  {
+    "name": "NS OGSR",
+    "nameEn": "NS OGSR",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/ns_ogsr_logo.png",
+    "description": "Наши партнёры.",
+    "descriptionEn": "Our partners.",
+    "link": "https://discord.gg/qEAftByndK"
+  },
+  {
+    "name": "Lost World",
+    "nameEn": "Lost World",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/lwm_logo.png",
+    "description": "Новые большие локации в Зове Припяти. Независимый проект внутри M.F.S. Team.",
+    "descriptionEn": "New large-scale locations in Call of Pripyat. An independent project within M.F.S. Team.",
+    "link": "https://vk.com/lwmod"
+  },
+  {
+    "name": "За Гранью Реальности",
+    "nameEn": "Beyond Reality",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/zgr_logo.png",
+    "description": "Сюжетная модификация для Зова Припяти на базе Advanced X-Ray от нашего дизайнера уровня - Redix.",
+    "descriptionEn": "A story-driven mod for Call of Pripyat powered by Advanced X-Ray, developed by our level designer, Redix.",
+    "link": "https://vk.com/zagranyurealnosti"
+  },
+  {
+    "name": "Тайна Кордона",
+    "nameEn": "The Secret of the Cordon",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/tk_logo.png",
+    "description": "Первая сюжетная модификация для Зова Припяти на базе Advanced X-Ray.",
+    "descriptionEn": "The first story-driven mod for Call of Pripyat powered by Advanced X-Ray.",
+    "link": "https://ap-pro.ru/forums/topic/4859-tayna-kordona/"
+  },
+  {
+    "name": "Dance Maniac Music",
+    "nameEn": "Dance Maniac Music",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/347b8a53_________DM_512.png",
+    "description": "Авторская музыка, которая часто звучит в наших видеороликах и встречается в модификациях.",
+    "descriptionEn": "Original music frequently featured in our videos and mods.",
+    "link": "https://www.youtube.com/@DanceManiacMusic"
+  },
+  {
+    "name": "STCS Weapons Pack",
+    "nameEn": "STCS Weapons Pack",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/stcop_logo.png",
+    "description": "Оружейный пак для Чистого Неба.",
+    "descriptionEn": "Clear Sky weapon pack.",
+    "link": "https://ap-pro.ru/forums/topic/4436-stcs-weapon-pack-36/"
   }
 ]
