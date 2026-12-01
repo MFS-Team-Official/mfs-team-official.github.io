@@ -30,6 +30,9 @@ jobs:
           mkdir -p _site
           cp -r index.html assets admin locales robots.txt .nojekyll _site/
           if [ -f sitemap.xml ]; then cp sitemap.xml _site/; fi
+          for file in google*.html; do
+            if [ -f "$file" ]; then cp "$file" _site/; fi
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
