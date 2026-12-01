@@ -1,1 +1,43 @@
-[]
+[
+  {
+    "name": "Dance Maniac",
+    "nameEn": "Dance Maniac",
+    "role": "Основатель команды, ведущий разработчик",
+    "roleEn": "Team Founder & Lead Developer",
+    "link": "https://github.com/DanceManiac"
+  },
+  {
+    "name": "Charlie Carious",
+    "nameEn": "Charlie Carious",
+    "role": "Программист C++",
+    "roleEn": "С++ Developer",
+    "link": "https://github.com/cari0us"
+  },
+  {
+    "name": "Hrusteckiy",
+    "nameEn": "Hrusteckiy",
+    "role": "Программист C++",
+    "roleEn": "С++ Developer",
+    "link": "https://github.com/Hrusteckiy"
+  },
+  {
+    "name": "Wilder Bringer",
+    "nameEn": "Wilder Bringer",
+    "role": "Ведущий разработчик AWP, оружейник, аниматор",
+    "roleEn": "AWP Lead Developer, Weapon Artist & Animator",
+    "link": "https://github.com/WhiteHaired"
+  },
+  {
+    "name": "Redix",
+    "nameEn": "Redix",
+    "role": "Дизайнер уровней",
+    "roleEn": "Level Designer",
+    "link": "https://ap-pro.ru/profile/41358-redix/"
+  },
+  {
+    "name": "Asurah26",
+    "nameEn": "Asurah26",
+    "role": "Аниматор",
+    "roleEn": "Animator"
+  }
+]
