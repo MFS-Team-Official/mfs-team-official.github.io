@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Advanced X-Ray",
+    "category": "engine",
+    "code": "AXR",
+    "description": "Движок для S.T.A.L.K.E.R.",
+    "descriptionEn": "Engine for S.T.A.L.K.E.R."
+  },
+  {
+    "title": "Global Stalker Weather Rework",
+    "category": "graphics",
+    "code": "GSWR",
+    "description": "Графическая модификация для S.T.A.L.K.E.R.",
+    "descriptionEn": "Graphics modification for S.T.A.L.K.E.R."
+  },
+  {
+    "title": "Приключения Толика",
+    "category": "story",
+    "code": "ПТ",
+    "description": "Сюжетная модификация.",
+    "titleEn": "Tolik’s Adventures",
+    "descriptionEn": "Story modification.",
+    "codeEn": "TA"
+  },
+  {
+    "title": "Последствия",
+    "category": "story",
+    "code": "ПС",
+    "description": "Сюжетная модификация.",
+    "titleEn": "Aftermath",
+    "descriptionEn": "Story modification.",
+    "codeEn": "AM"
+  },
+  {
+    "title": "Advanced Weapon Pack",
+    "category": "weapon",
+    "code": "AWP",
+    "description": "Оружейная модификация для игры.",
+    "descriptionEn": "Weapon modification for the game."
+  },
+  {
+    "title": "Advanced Compressor",
+    "category": "software",
+    "code": "AC",
+    "description": "Программное обеспечение для моддинга.",
+    "descriptionEn": "Modding software."
+  }
+]
