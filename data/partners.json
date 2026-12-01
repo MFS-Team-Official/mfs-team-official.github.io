@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "name": "Red Boys Team",
+    "nameEn": "Red Boys Team",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/another_reality_logo.png",
+    "description": "Команда разработчиков модификации Другая Реальность.",
+    "descriptionEn": "The development team behind the Another Reality mod.",
+    "link": "https://vk.ru/honor_union_official_group"
+  },
+  {
+    "name": "Another Team",
+    "nameEn": "Another Team",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/another_team_logo.png",
+    "description": "Разработчики модификации Забытый Отряд.",
+    "descriptionEn": "Developers of the Forgotten Squad mod.",
+    "link": "https://vk.ru/another.team_mods"
+  },
+  {
+    "name": "CorryZeron Design",
+    "nameEn": "CorryZeron Design",
+    "role": "",
+    "roleEn": "",
+    "image": "assets/images/partners/corry_zeron_logo.png",
+    "description": "Наш друг и UI-художник, который иногда нам помогает с логотипами.",
+    "descriptionEn": "Our friend and UI artist who occasionally helps us with logo design.",
+    "link": "https://vk.ru/corryzeronofficial"
+  }
+]
