@@ -28,7 +28,7 @@ jobs:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
       - run: |
           mkdir -p _site
-          cp -r index.html assets admin locales robots.txt .nojekyll _site/
+          cp -r index.html favicon.ico assets admin locales robots.txt .nojekyll _site/
           if [ -f sitemap.xml ]; then cp sitemap.xml _site/; fi
           for file in google*.html yandex_*.html; do
             if [ -f "$file" ]; then cp "$file" _site/; fi
