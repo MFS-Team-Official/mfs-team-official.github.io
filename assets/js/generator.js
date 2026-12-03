@@ -3,7 +3,7 @@
 const translations = typeof module!=="undefined"&&module.exports ? require("../../locales/en.json") : root.MFSTranslations;
 function renderer(lang){const t=s=>lang==='en'?(translations[s]||s):s;
 const cats=[['engine',t("Движки"),'XR','#344d73'],['graphics',t("Графика"),'WX','#385b64'],['story',t("Сюжет"),'ST','#594962'],['weapon',t("Оружейные"),'WP','#59536f'],['software',t("Софт"),'SW','#345879'],['addon-xray',t("Аддоны к Advanced X-Ray"),'AX','#344d73'],['addon-awp',t("Аддоны к Advanced Weapon Pack"),'AW','#59536f']];
-const platforms=['GitHub','Boosty','VK','Discord','YouTube','AP-PRO'];
+const platforms=['GitHub','Boosty','VK','Telegram','Discord','YouTube','AP-PRO'];
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function url(s,asset=false){s=String(s??'').trim();if(/^https?:\/\/[^\s]+$/i.test(s)){try{const u=new URL(s);if(u.hostname&&!u.username&&!u.password)return u.href}catch{}}if(asset&&/^(?:\.\/)?[\w\-./%]+\.(?:png|jpe?g|webp|gif|avif|svg)$/i.test(s)&&!s.includes('..')&&!s.startsWith('/'))return s;return ''}
 const cat=id=>cats.find(c=>c[0]===id)||cats[0];
