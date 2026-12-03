@@ -24,7 +24,7 @@
     "descriptionEn": "A gameplay and graphics modification for S.T.A.L.K.E.R. featuring reworked weather cycles, enhanced lighting, engine and shader improvements, and winter mode support.",
     "titleEn": "Global Stalker Weather Rework",
     "codeEn": "GSWR",
-    "status": "GSWR",
+    "status": "1.5.21",
     "statusEn": "1.5.21",
     "image": "assets/images/projects/gswr.png",
     "details": "Global Stalker Weather Rework (G.S.W.R. Addon) - геймплейно-графическая модификация, берущая в себя не только\nизменения в погодных циклах и освещении, но также движковые и шейдерные правки. Данный аддон разрабатывается в первую очередь для других модмейкеров. Особенностью модификации является возможность переключить режим с дефолтного на зимний или наоборот (останется закинуть в свой проект только соответствующие текстуры, звуки и т.д.), а также относительно большой спектр движковых правок, направленных на улучшение графической составляющей.",
