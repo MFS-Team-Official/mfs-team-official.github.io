@@ -1,5 +1,29 @@
 [
   {
+    "title": "Advanced X-Ray: новый этап развития Advanced Emissive!",
+    "titleEn": "Advanced X-Ray: Taking Advanced Emissive to the next level!",
+    "date": "2026-12-07",
+    "description": "От простого самосвечения текстур к полноценному освещению окружающего пространства!\n\nТехнология Advanced Emissive впервые была реализована в X-Ray именно нашей командой в рамках проекта Advanced X-Ray. С момента своего появления она нашла применение в различных модификациях. Одним из наиболее наглядных примеров её использования является эффект перегрева оружия в Advanced Weapon Pack.",
+    "descriptionEn": "From simple surface emission to dynamic environmental lighting!\n\nAdvanced Emissive technology was first introduced to the X-Ray Engine by our team as part of the Advanced X-Ray project. Since its introduction, it has been used in various modifications, with weapon overheating effects in Advanced Weapon Pack being one of the most notable examples.",
+    "body": "В шестом обновлении движка возможности данной технологии были значительно расширены благодаря её интеграции с системой глобального освещения (GI).\n\nТеперь эмиссионные поверхности способны не только светиться сами, но и освещать окружающие объекты. При этом цвет, интенсивность и радиус освещения определяются автоматически на основе карты самосвечения, избавляя разработчиков модификаций от необходимости вручную размещать дополнительные источники света.\n\nТаким образом, раскалённые металлические поверхности, светящиеся элементы оборудования, аномальные образования и другие эмиссионные объекты могут стать полноценной частью системы освещения окружающего пространства.\n\nОднако изменения затронули не только поверхности объектов. В шестом обновлении Advanced X-Ray также появились специальные эмиссионные шейдеры для системы частиц.\n\nТеперь искры, пламя, энергетические разряды и другие эффекты, использующие систему частиц, также могут создавать собственное освещение. При этом учитываются цвет и прозрачность частиц, позволяя освещению динамически изменяться вместе с самим эффектом.\n\nДля разработчиков модификаций всё это открывает широкие возможности по созданию новых визуальных эффектов без необходимости реализации дополнительных механизмов управления источниками света.\n\nAdvanced Emissive перестаёт быть исключительно технологией самосвечения поверхностей и становится полноценным инструментом создания динамических световых эффектов.\n\nПредлагаем ознакомиться со скриншотами и видеодемонстрацией обновлённой технологии!",
+    "bodyEn": "With the sixth engine update, the capabilities of this technology have been significantly expanded through integration with the Global Illumination (GI) system.\n\nEmissive surfaces can now not only glow but also illuminate their surroundings. The color, intensity, and radius of the resulting illumination are automatically determined based on the emissive map, eliminating the need for mod developers to manually place additional light sources.\n\nThis allows heated metal surfaces, glowing equipment components, anomalies, and other emissive objects to become an integral part of environmental lighting.\n\nHowever, these improvements are not limited to object surfaces. The sixth Advanced X-Ray update also introduces dedicated emissive shaders for the particle system.\n\nSparks, flames, energy discharges, and other particle-based effects can now generate their own illumination. The system also takes particle color and transparency into account, allowing the lighting to change dynamically alongside the visual effect itself.\n\nFor mod developers, these improvements open up new possibilities for creating visually impressive and atmospheric effects without having to implement additional light source management mechanisms.\n\nAdvanced Emissive is evolving beyond simple surface emission into a powerful tool for creating dynamic lighting effects.\n\nCheck out our screenshots and video demonstration of the updated technology!",
+    "image": "assets/images/news/31f4a64b_ae_1.png",
+    "link": "https://vk.ru/wall-54960260_10334",
+    "screenshots": [
+      "assets/images/news/b7e03e67_ae_2.png",
+      "assets/images/news/f2d917e9_ae_3.png",
+      "assets/images/news/6eea3ca0_ae_4.png",
+      "assets/images/news/149446bf_ae_5.png",
+      "assets/images/news/c3c56136_ae_6.png",
+      "assets/images/news/be926472_ae_7.png",
+      "assets/images/news/734dc81b_ae_8.png",
+      "assets/images/news/7aee7d88_ae_9.png"
+    ],
+    "videos": [
+      "https://youtu.be/osMWLp89Rdc?si=vRvmDTvEfeBa7yZ7"
+    ]
+  },
+  {
     "title": "Advanced X-Ray: оптимизация северного сияния!",
     "titleEn": "Advanced X-Ray: Aurora Rendering Optimization!",
     "date": "2026-12-06",
