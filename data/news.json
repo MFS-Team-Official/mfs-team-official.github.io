@@ -1,5 +1,26 @@
 [
   {
+    "title": "Advanced X-Ray: улучшенный низинный туман!",
+    "titleEn": "Advanced X-Ray: Improved Ground Fog!",
+    "date": "2026-12-10",
+    "description": "Низинный туман уже достаточно давно является частью графических возможностей Advanced X-Ray и активно используется в Global Stalker Weather Rework, однако в шестом обновлении движка эта технология получила дальнейшее развитие.\n\nОдним из основных изменений стала переработка формулы расчёта плотности тумана. Это позволило добиться более корректного распределения дымки по высоте, благодаря чему она естественнее скапливается в низинах и постепенно рассеивается на возвышенностях.",
+    "descriptionEn": "Ground fog has been part of Advanced X-Ray's graphical capabilities for quite some time, but with the sixth engine update, this technology has received further improvements.\n\nOne of the key changes is the reworked fog density calculation formula. This provides more accurate vertical fog distribution, allowing it to accumulate naturally in low-lying areas and gradually dissipate at higher elevations.",
+    "body": "Наиболее значимым нововведением стало внедрение технологии Ray Marching, благодаря которой низинный туман теперь способен учитывать освещение окружающей сцены.\n\nСолнечный свет, костры, фонари и другие источники освещения могут влиять на цвет туманного слоя. Например, вблизи костра дымка приобретает тёплые оттенки, а в ночное время свет фонарей позволяет создавать более выразительные и атмосферные визуальные эффекты.\n\nПри этом низинный туман по-прежнему работает совместно с обычным погодным туманом, дополняя его, а не заменяя.\n\nПоскольку Advanced X-Ray является прежде всего платформой для разработки модификаций, особое внимание было уделено гибкости настройки обновлённой технологии. Для этого предусмотрен отдельный набор шейдерных параметров, позволяющий управлять:\n\n\uD83D\uDD39 Плотностью и толщиной туманного слоя.\n\n\uD83D\uDD39 Качеством расчётов.\n\n\uD83D\uDD39 Степенью влияния различных источников освещения.\n\nБлагодаря этому разработчики модификаций смогут гораздо точнее формировать атмосферу своих проектов — от едва заметной утренней дымки над землёй до густого освещённого тумана, заполняющего низины Зоны.",
+    "bodyEn": "The most significant improvement is the introduction of Ray Marching technology, which allows ground fog to respond to the lighting of the surrounding scene.\n\nSunlight, campfires, flashlights, and other light sources can now influence the color of the fog layer. For example, fog near a campfire can take on warm tones, while flashlights at night can create more striking and atmospheric visual effects.\n\nGround fog continues to work alongside regular weather fog, complementing it rather than replacing it.\n\nSince Advanced X-Ray is primarily a platform for mod development, particular attention has been paid to the flexibility of the updated technology. A dedicated set of shader parameters allows developers to control:\n\n\uD83D\uDD39 Fog density and layer thickness.\n\n\uD83D\uDD39 Rendering quality.\n\n\uD83D\uDD39 The degree of influence of various light sources.\n\nThese improvements give mod developers greater control over the atmosphere of their projects — from subtle morning mist hovering above the ground to dense, illuminated fog filling the lowlands of the Zone.\n\nCheck out our video demonstration of the improved technology!",
+    "image": "assets/images/news/576a0ee8___________________________.png",
+    "link": "",
+    "videos": [
+      "https://youtu.be/2uOZq0aV9zY?si=8NEcKgMjIoWfF12n"
+    ],
+    "screenshots": [
+      "assets/images/news/4c327e61_fog_1.png",
+      "assets/images/news/bb627aa1_fog_2.png",
+      "assets/images/news/0b7154f0_fog_3.png",
+      "assets/images/news/292bbfc7_fog_4.png",
+      "assets/images/news/2d518844_fog_5.png"
+    ]
+  },
+  {
     "title": "Advanced Weapon Pack 1.2: дневники разработки!",
     "titleEn": "Advanced Weapon Pack 1.2: Development Diaries!",
     "date": "2026-12-09",
