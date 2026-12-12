@@ -1,5 +1,16 @@
 [
   {
+    "title": "Advanced X-Ray: улучшенная цветокоррекция и управление тонмаппингом!",
+    "titleEn": "Advanced X-Ray: Improved Color Grading and Tone Mapping Control!",
+    "date": "2026-12-12",
+    "description": "В шестом обновлении Advanced X-Ray была проведена работа над совместимостью системы цветокоррекции с алгоритмом тонмаппинга ACES.",
+    "descriptionEn": "The sixth Advanced X-Ray update introduces improved compatibility between the engine's color grading system and the ACES tone mapping algorithm.",
+    "body": "Теперь цветокоррекция при использовании ACES синхронизирована с существующей системой цветокоррекции движка. На итоговое изображение корректно влияют как пользовательские пресеты и настройки цветокоррекции, так и параметры, заданные непосредственно в погодных циклах.\n\nПомимо этого, была реализована возможность управления параметрами тонмаппинга из погодной системы. Таким образом, разработчики модификаций теперь могут настраивать не только цветовую палитру, но и параметры тонмаппинга индивидуально для различных погодных условий и времени суток.\n\nДанные изменения позволяют в полной мере использовать возможности существующей системы цветокоррекции совместно с ACES, а также предоставляют авторам модификаций дополнительный контроль над визуальным оформлением своих проектов.",
+    "bodyEn": "Color grading when using ACES is now fully integrated with the engine's existing color grading system. Both user-defined color grading presets and settings, as well as parameters specified directly in weather cycles, now correctly affect the final image.\n\nIn addition, the ability to control tone mapping parameters directly through the weather system has been implemented. Mod developers can now customize not only the color palette but also tone mapping parameters individually for different weather conditions and times of day.\n\nThese improvements allow the existing color grading system to be fully utilized alongside ACES, while providing mod developers with greater control over the visual appearance of their projects.",
+    "image": "assets/images/news/90da07d2_advanced_xray_color_grading_comparison.png",
+    "link": "https://vk.ru/wall-54960260_10351"
+  },
+  {
     "title": "Advanced X-Ray: улучшенный низинный туман!",
     "titleEn": "Advanced X-Ray: Improved Ground Fog!",
     "date": "2026-12-10",
