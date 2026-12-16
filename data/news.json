@@ -1,5 +1,23 @@
 [
   {
+    "title": "Advanced X-Ray: попиксельное размытие в движении!",
+    "titleEn": "Advanced X-Ray: Per-Pixel Motion Blur!",
+    "date": "2026-12-16",
+    "description": "В числе графических нововведений шестого обновления Advanced X-Ray появится технология Per-Pixel Motion Blur из аддона Screen Space Shaders, разработанного Ascii1457.",
+    "descriptionEn": "Among the graphical improvements coming in the sixth Advanced X-Ray update is Per-Pixel Motion Blur technology from the Screen Space Shaders add-on developed by Ascii1457.",
+    "body": "Основной особенностью данной технологии является то, что размытие рассчитывается индивидуально для каждого пикселя изображения с учётом направления и скорости его движения на экране.\r\n\r\nВ отличие от классической реализации Motion Blur в X-Ray, новая технология учитывает не только движение камеры, но и движение отдельных объектов внутри сцены.\r\n\r\nНапример, даже при неподвижной камере пробегающий мимо мутант или движущееся оружие в руках персонажа могут подвергаться размытию, в то время как неподвижное окружение сохраняет свою чёткость.\r\n\r\nТаким образом, новая реализация Motion Blur позволяет добиться более естественной передачи движения, подчеркнуть динамичность оружейных анимаций и сделать визуальное восприятие движущихся объектов более выразительным, не жертвуя чёткостью неподвижных элементов сцены.\r\n\r\nИ конечно же данный эффект будет строго под опцией, ведь мы прекрасно понимаем, что не все любят эффекты размытия в игре.",
+    "bodyEn": "The key feature of this technology is that motion blur is calculated individually for each pixel of the image, taking into account the direction and speed of its movement on the screen.\n\nUnlike the classic Motion Blur implementation in X-Ray, this new technology accounts not only for camera movement but also for the movement of individual objects within the scene.\n\nFor example, even when the camera remains stationary, a mutant running past or a weapon moving in the player's hands can be affected by motion blur, while the stationary environment remains sharp.\n\nThis new Motion Blur implementation provides a more natural representation of motion, emphasizes the dynamics of weapon animations, and makes moving objects appear more visually expressive without sacrificing the clarity of stationary elements within the scene.\n\nAnd, of course, this effect will be entirely optional, as we fully understand that not everyone enjoys motion blur effects in games.",
+    "image": "assets/images/news/21ed3bb0_mblur_5.png",
+    "link": "https://vk.ru/wall-54960260_10353",
+    "screenshots": [
+      "assets/images/news/243d22ec_mblur_1.png",
+      "assets/images/news/c3d9763e_mblur_2.png",
+      "assets/images/news/70ffd939_mblur_3.png",
+      "assets/images/news/e2df15b0_mblur_4.png",
+      "assets/images/news/98dd9eb0_mblur_6.png"
+    ]
+  },
+  {
     "title": "Advanced X-Ray: улучшенная цветокоррекция и управление тонмаппингом!",
     "titleEn": "Advanced X-Ray: Improved Color Grading and Tone Mapping Control!",
     "date": "2026-12-12",
