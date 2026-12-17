@@ -1,5 +1,19 @@
 [
   {
+    "title": "Advanced X-Ray: плавные переходы и смешивание светил!",
+    "titleEn": "Advanced X-Ray: Smooth Celestial Body Transitions and Blending!",
+    "date": "2026-12-17",
+    "description": "Плавная смена погодных условий является важной составляющей атмосферной и визуально целостной картины окружающего мира. Однако в оригинальном X-Ray при переходе между погодными секциями солнце и луна могли резко появляться, исчезать или менять свой внешний вид, нарушая естественность погодных переходов.",
+    "descriptionEn": "Smooth transitions between weather conditions are an important part of creating an atmospheric and visually cohesive environment. However, in the original X-Ray Engine, the Sun and Moon could abruptly appear, disappear, or change their appearance during transitions between weather sections, disrupting the natural flow of weather changes.",
+    "body": "В шестом обновлении Advanced X-Ray данная особенность была устранена благодаря реализации системы плавных переходов и смешивания светил.\n\nТеперь при смене погодных секций светила могут постепенно появляться, затухать и плавно изменять свои визуальные характеристики, сохраняя согласованность с остальными составляющими погодной системы.\n\nПри этом новая реализация предусматривает гибкие возможности настройки. Разработчикам модификаций доступны отдельные параметры, позволяющие управлять:\n\n\uD83D\uDD39 Общей продолжительностью смешивания светил.\n\uD83D\uDD39 Скоростью появления светил.\n\uD83D\uDD39 Скоростью их исчезновения.\n\nОсобенно заметным данное улучшение становится при смене времени суток, переходах между ясной и облачной погодой, а также в сложных погодных циклах, использующих различные профили солнца и луны.\n\nБлагодаря этому авторы модификаций смогут добиться более естественного поведения светил и точнее настроить характер погодных переходов в соответствии с особенностями своих проектов.\n\nОценить работу новой системы можно в представленной видеодемонстрации!",
+    "bodyEn": "In the sixth Advanced X-Ray update, this issue has been addressed through the implementation of a smooth celestial body transition and blending system.\n\nCelestial bodies can now gradually fade in, fade out, and smoothly change their visual characteristics during transitions between weather sections, remaining consistent with other components of the weather system.\n\nThe new implementation also offers flexible customization options. Mod developers have access to dedicated parameters that allow them to control:\n\n\uD83D\uDD39 Overall celestial body blending duration.\n\uD83D\uDD39 Celestial body fade-in speed.\n\uD83D\uDD39 Celestial body fade-out speed.\n\nThese improvements are particularly noticeable during changes in the time of day, transitions between clear and cloudy weather, and complex weather cycles that utilize different Sun and Moon profiles.\n\nThis allows mod developers to achieve more natural celestial body behavior and fine-tune weather transitions to suit the specific needs of their projects.\n\nCheck out our video demonstration to see the new system in action!",
+    "image": "assets/images/news/121e0ff2_______________________________________________.png",
+    "link": "https://vk.ru/wall-54960260_10356",
+    "videos": [
+      "https://youtu.be/mbTh8cvw22Q?si=cNhejJtU4kXfb21U"
+    ]
+  },
+  {
     "title": "Advanced X-Ray: Новый шейдер солнца!",
     "titleEn": "Advanced X-Ray: New Sun Shader!",
     "date": "2026-12-17",
