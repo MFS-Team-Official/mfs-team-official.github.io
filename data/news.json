@@ -1,5 +1,22 @@
 [
   {
+    "title": "Advanced X-Ray: Новый шейдер солнца!",
+    "titleEn": "Advanced X-Ray: New Sun Shader!",
+    "date": "2026-12-17",
+    "description": "В шестом обновлении Advanced X-Ray разработчики модификаций получат возможность использовать новый шейдер солнечного диска — Advanced Sun.\n\nВ отличие от штатного шейдера светил, Advanced Sun позволяет придать солнечному диску собственную анимированную поверхность, имитирующую грануляцию и конвекционные процессы фотосферы Солнца.",
+    "descriptionEn": "In the sixth Advanced X-Ray update, mod developers will gain access to a new solar disc shader — Advanced Sun.\n\nUnlike the standard celestial body shader, Advanced Sun gives the solar disc its own animated surface, simulating granulation and convection processes in the Sun's photosphere.",
+    "body": "Новый шейдер объединяет несколько визуальных эффектов:\n\n\uD83D\uDD39 HDR-самосвечение — формирует яркое свечение солнечного диска с эффектом Bloom, учитывая цвет светила, заданный в погодном цикле.\n\n\uD83D\uDD39 Анимированная фотосфера — динамическая грануляция и крупные конвекционные ячейки делают поверхность солнца визуально более живой.\n\n\uD83D\uDD39 Рефракция — эффект искажения изображения в пределах солнечного диска и непосредственно вокруг него, имитирующий преломление света в нагретом воздухе.\n\nПри этом форма солнечного диска по-прежнему определяется используемой текстурой, а настройки его размера, цвета, положения на небосводе, бликов и градиентов продолжают работать штатным образом.\n\nВажной особенностью Advanced Sun является его опциональность. Новый шейдер не заменяет стандартный шейдер светил, а подключается индивидуально к необходимым профилям. Таким образом, существующие погодные конфигурации сохраняют совместимость и не требуют каких-либо изменений.\n\nНовая технология расширяет возможности визуального оформления погодных циклов, позволяя авторам модификаций самостоятельно выбирать между классическим и более детализированным представлением солнца в своих проектах.\n\nПодробности подключения и настройки нового шейдера будут доступны в документации Advanced X-Ray.",
+    "bodyEn": "Unlike the standard celestial body shader, Advanced Sun gives the solar disc its own animated surface, simulating granulation and convection processes in the Sun's photosphere.\n\nThe new shader combines several visual effects:\n\n\uD83D\uDD39 HDR Emission — creates a bright, glowing solar disc with a Bloom effect, taking into account the sun color specified in the weather cycle.\n\n\uD83D\uDD39 Animated Photosphere — dynamic granulation and large convection cells give the Sun's surface a more lifelike appearance.\n\n\uD83D\uDD39 Refraction — distorts the image within and immediately around the solar disc, simulating the refraction of light through heated air.\n\nThe shape of the solar disc is still determined by the texture used, while its size, color, position in the sky, lens flares, and gradients continue to function as usual.\n\nAn important feature of Advanced Sun is its optional nature. The new shader does not replace the standard celestial body shader and can be assigned individually to specific profiles. This ensures compatibility with existing weather configurations without requiring any modifications.\n\nThis new technology expands the visual customization capabilities of weather cycles, allowing mod developers to choose between the classic and a more detailed representation of the Sun in their projects.\n\nDetailed instructions for implementing and configuring the new shader will be available in the Advanced X-Ray documentation.",
+    "image": "assets/images/news/0e9b4e6b_axr_sun_1.png",
+    "link": "https://vk.ru/wall-54960260_10354",
+    "screenshots": [
+      "assets/images/news/36b471f2_axr_sun_2.png",
+      "assets/images/news/bf346825_axr_sun_3.png",
+      "assets/images/news/7fadca40_axr_sun_4.png",
+      "assets/images/news/c2862b3c_axr_sun_5.png"
+    ]
+  },
+  {
     "title": "Advanced X-Ray: попиксельное размытие в движении!",
     "titleEn": "Advanced X-Ray: Per-Pixel Motion Blur!",
     "date": "2026-12-16",
